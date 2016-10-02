@@ -1,1 +1,13 @@
-Welcome to the Darkstar wiki!
+## Installation
+
+## Configuration
+
+## Requirements
+
+## Bugs & Feature Requests
+
+## Documentation
+
+## Contribute
+
+## Copyright & License
